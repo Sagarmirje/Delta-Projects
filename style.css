@@ -1,0 +1,53 @@
+body{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.box-containers{
+    display: flex;
+    
+    justify-content: center;
+    height: 800px;
+    width: 800px;
+}
+
+.one,.two,.three,.four{
+    height: 100px;
+    width: 100px;
+    margin: 20px;
+    border: 2px solid black;
+    border-radius: 20%;
+}
+
+.one{
+ background-color: rgb(198, 91, 120);
+ border: 2px solid black;
+ 
+}
+
+.two{
+    background-color: rgb(99, 159, 180);
+
+
+}
+
+.three{
+    background-color: rgb(228, 149, 85);
+
+}
+
+.four{
+    background-color: rgb(131, 154, 231);
+
+}
+
+.flash{
+    background-color: white;
+}
+
+.userpress{
+    background-color: green;
+}
